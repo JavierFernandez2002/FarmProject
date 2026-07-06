@@ -1,0 +1,8 @@
+# Config declarativa de la granja. Versionable (NO contiene secretos).
+# El access code de cada impresora se resuelve desde la variable de entorno
+# nombrada en 'access_code_env' (ver .env).
+printers:
+  - serial: "03900D591300159"
+    ip: "192.168.1.103"
+    name: "Impresora 44"
+    access_code_env: "PRINTER_01_ACCESS_CODE"
